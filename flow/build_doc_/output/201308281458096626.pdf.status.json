@@ -8,46 +8,50 @@
     "record_hash": "8f80002dab257990"
   },
   "state": {
-    "last_revision": 3,
+    "last_revision": 20,
     "edits_file": "201308281458096626.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {
-      "page_ocr": {
-        "status": "waiting",
-        "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahsoil/flow/build_doc_/batches/deferred.jsonl)",
-        "at": "2026-12-10T10:12:14.019880+00:00"
-      }
-    },
+    "steps": {},
     "steps_seen": {
       "import": "18c7e8ef5e096599ad6415cb44b360a26e3f917c5e394043874aa6265b51a141 18c7e8ef5e096599ad6415cb44b360a26e3f917c5e394043874aa6265b51a141 1",
       "text": "f9c62a0ab5fcfc81 2df18d52ff7bf9ac 1",
       "text_kind": "252ffd36b6b239a5 4288f3a8780e7688 1",
-      "page_ocr": "- - 1",
-      "ocr_doubt": "- - 1",
-      "budget_ocr": "- - 1",
-      "gcv_page": "- - 0",
-      "words": "- - 1",
-      "text_check": "- - 1",
-      "shapes": "- - 1",
-      "lines": "- - 1",
-      "layout": "- - 1",
-      "tables": "- - 1",
-      "table_check": "- - 1",
-      "split": "- - 1",
-      "roles": "- - 1",
-      "lists": "- - 1",
-      "role_check": "- - 1",
-      "block_check": "- - 1",
-      "values": "- - 1",
-      "issues_report": "1dc7f26a2c21e8a8 - 1",
-      "repeats_report": "7549f312a214d1e8 - 1",
-      "tables_report": "dc519d12d83ec555 - 1"
+      "page_ocr": "854cd7ad6dfa2db4 961608848f653be0 1",
+      "ocr_doubt": "e988b8dd592fe9ac c1eddf222c4be910 1",
+      "budget_ocr": "61bea5375a1300ed 07832d3db78a7dc3 1",
+      "gcv_page": "8f0d1ff12b185ff5 a2bf1fcd62a91de1 1",
+      "words": "a9a8431341dab7a5 76e61c651eb9968f 1",
+      "text_check": "fe96d70363662401 a462ea7c73befb73 1",
+      "shapes": "89d58d0fb2a5323d db3755659cf61dd7 1",
+      "lines": "bcbf877bd2ac67eb 5b1b318aefe58a19 1",
+      "layout": "943e4cf92f2530e3 732c5115004f916f 1",
+      "tables": "cc535f910bea2801 f015ddae48a63d24 1",
+      "table_check": "913dceab071db7cd fffc30b3cd74ebb4 1",
+      "split": "61d2182aeff8f5a5 fda9f4b0ab336189 1",
+      "roles": "ee5f35810f762d23 c032d94a15291f4f 1",
+      "lists": "49b8e009299603d3 5e26fa5f8d11e0d0 1",
+      "role_check": "8ca5e744c94d9aea 1b5e4fc9fda251fa 1",
+      "block_check": "9fe4ba263595ff22 67a9ba136582da41 1",
+      "values": "311b80ebc9987cfc ecff83b6e8f8a72a 1",
+      "issues_report": "eeb48b4f77d8efb1 - 1",
+      "repeats_report": "df3f209d9197417f - 1",
+      "tables_report": "7461b55604cbcb85 - 1"
     }
   },
-  "status": "waiting",
+  "status": "done",
   "issues": {
-    "total": 8,
+    "total": 13,
     "by_code": {
+      "core:block_unfinished": {
+        "severity": "info",
+        "count": 4,
+        "step": "block_check"
+      },
+      "core:section_missing": {
+        "severity": "warning",
+        "count": 1,
+        "step": "role_check"
+      },
       "core:text_broken_reph": {
         "severity": "warning",
         "count": 4,
@@ -70,20 +74,102 @@
       "task": "text_layer_kind",
       "version": "1",
       "config_hash": "7270d04f1d999b93"
+    },
+    "page_ocr": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "d4c394364a300c45"
+    },
+    "ocr_doubt": {
+      "task": "ocr_agreement",
+      "version": "1",
+      "config_hash": "bafa54be4d21df5e"
+    },
+    "budget_ocr": {
+      "task": "budget_tagger",
+      "version": "1",
+      "config_hash": "320649efbcca2489"
+    },
+    "gcv_page": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "e4e534f5976d2e9a"
+    },
+    "words": {
+      "task": "pick",
+      "version": "1",
+      "config_hash": "9b85476aebb911e4"
+    },
+    "text_check": {
+      "task": "deva_check",
+      "version": "2",
+      "config_hash": "9a1b77773d6e120b"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
+    },
+    "lines": {
+      "task": "ruled_lines",
+      "version": "1",
+      "config_hash": "8e98afcc6ccfb907"
+    },
+    "layout": {
+      "task": "pdftable_finder",
+      "version": "4",
+      "config_hash": "340226968acbc351"
+    },
+    "tables": {
+      "task": "pdftable_cells",
+      "version": "4",
+      "config_hash": "45d4351484c281d2"
+    },
+    "table_check": {
+      "task": "ruled_table_check",
+      "version": "1",
+      "config_hash": "77b024489bab893f"
+    },
+    "split": {
+      "task": "section_splitter",
+      "version": "2",
+      "config_hash": "74c13122b03cd09f"
+    },
+    "roles": {
+      "task": "pattern_tagger",
+      "version": "1",
+      "config_hash": "5ad5901c329c7e3e"
+    },
+    "lists": {
+      "task": "list_finder",
+      "version": "2",
+      "config_hash": "ca8c008a37ab79e8"
+    },
+    "role_check": {
+      "task": "pattern_check",
+      "version": "1",
+      "config_hash": "13dc2becc37c4f9c"
+    },
+    "block_check": {
+      "task": "block_check",
+      "version": "1",
+      "config_hash": "d7547d9eb4bde633"
+    },
+    "values": {
+      "task": "value_tagger",
+      "version": "1",
+      "config_hash": "a4cacb04eb078be5"
     }
   },
   "pages": 4,
   "image_pages": 4,
   "output": {
     "path": "../../export/build_doc_/201308281458096626.pdf.govdoc.json.zst",
-    "sha256": "149f8d2fb7327934eaa4be7b10f10975d0c8e843efc9324ebb1d067a8b0b8048",
-    "sha1": "6JSCGVDMFQZVFZBBWTWJORFWSMHJS3MH",
-    "size": 2580,
-    "revision": 3
+    "sha256": "d6e19b6245716f328967b62e4e0edfa48ccea01f4aab3ad39d4923df624a4b2f",
+    "sha1": "QKHN2FBJPW63X6ZIA52AVMIWSNYO25WM",
+    "size": 26591,
+    "revision": 20
   },
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "problem": {
-    "step": "page_ocr",
-    "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahsoil/flow/build_doc_/batches/deferred.jsonl)"
-  }
+  "fingerprint": "e894890612867e3d"
 }
